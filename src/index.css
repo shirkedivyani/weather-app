@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Gradient Background Animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.bg-animate-gradientBG {
+  animation: gradientBG 12s ease infinite;
+  background-size: 200% 200%;
+  transition: background 1s ease;
+}
+
+/* Spin Animation */
+@keyframes spinSlow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spinSlow 10s linear infinite;
+}
+
+/* Bounce Animation */
+@keyframes bounceSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-bounce-slow {
+  animation: bounceSlow 4s ease-in-out infinite;
+}
+
+/* Smoke Animation */
+@keyframes smoke {
+  0% { transform: translateY(0) scale(1); opacity: 0.3; }
+  50% { transform: translateY(-30px) scale(1.2); opacity: 0.5; }
+  100% { transform: translateY(-60px) scale(1.4); opacity: 0; }
+}
+.animate-smoke {
+  animation: smoke 6s linear infinite;
+}
+
+/* Smoke horizontal positions */
+.smoke-left-1 { left: 10%; }
+.smoke-left-2 { left: 25%; }
+.smoke-left-3 { left: 40%; }
+.smoke-left-4 { left: 55%; }
+.smoke-left-5 { left: 70%; }
+
+/* Weather Card */
+.weather-card {
+  @apply bg-white/20 backdrop-blur-md p-8 rounded-3xl shadow-2xl text-center w-full max-w-sm sm:max-w-md md:max-w-lg relative z-10;
+}
+
+/* Temperature Colors */
+.temp-hot { @apply text-red-500; }
+.temp-cold { @apply text-blue-500; }
+.temp-mild { @apply text-yellow-500; }
+
+/* Input & Button Styling */
+.weather-input {
+  @apply flex-1 p-3 rounded-full shadow-lg text-black focus:outline-none focus:ring-2 focus:ring-white transition;
+}
+
+.weather-button {
+  @apply px-6 py-3 bg-white text-gray-800 font-bold rounded-full shadow-lg hover:bg-gray-200 transition-all duration-300;
+}
+
+/* Title & Subtitle */
+.weather-title {
+  @apply text-5xl md:text-6xl font-extrabold text-white mb-2 drop-shadow-lg text-center;
+}
+.weather-subtitle {
+  @apply text-white/90 text-lg md:text-xl mb-8 text-center drop-shadow-md;
+}
+
+/* Big weather icon */
+.weather-icon {
+  @apply text-9xl my-4;
+}
+
+/* Weather-based text colors */
+.weather-sunny { @apply text-yellow-400; }
+.weather-cloudy { @apply text-gray-400; }
+.weather-rainy { @apply text-blue-500; }
+.weather-thunder { @apply text-purple-700; }
+.weather-snow { @apply text-white; }
+.weather-smoke { @apply text-gray-500; }
+
+/* Temperature override */
+.temp-hot { @apply text-red-500; }
+.temp-cold { @apply text-blue-500; }
+.temp-mild { @apply text-yellow-500; }
+
